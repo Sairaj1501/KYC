@@ -1,0 +1,36 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# Testing
+/coverage
+
+# Next.js build output
+/.next/
+/out/
+
+# Production
+/build
+/dist
+/.data/
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Local environment files
+.env*.local
+.env
+
+# Windows shim file for tool runner
+powershell.bat
+
+# OS files
+.DS_Store
+*.pem
+
+# TypeScript cache
+*.tsbuildinfo
+next-env.d.ts

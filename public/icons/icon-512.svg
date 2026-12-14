@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="abbRedGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF000F" />
+      <stop offset="100%" stop-color="#D9000D" />
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="512" height="512" rx="61" fill="url(#abbRedGrad)" />
+  
+  <!-- Subtle Industrial Grid / Lines Pattern -->
+  <g stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="1.5">
+    <line x1="26" y1="256" x2="486" y2="256" />
+    <line x1="256" y1="26" x2="256" y2="486" />
+  </g>
+
+  <!-- Central ABB Brand Mark & Industrial Symbol -->
+  <g transform="translate(26, 26)">
+    <!-- Brand Square -->
+    <rect x="55.199999999999996" y="69" width="349.6" height="322" rx="36.800000000000004" fill="#FFFFFF" fill-opacity="0.12" stroke="#FFFFFF" stroke-width="13.799999999999999" />
+    
+    <!-- Bold ABB Text -->
+    <text x="230" y="239.20000000000002" font-family="system-ui, -apple-system, 'Inter', sans-serif" font-weight="900" font-size="147.20000000000002" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central" letter-spacing="0.05em">ABB</text>
+
+    <!-- PO Command Pill -->
+    <rect x="115" y="299" width="230" height="73.60000000000001" rx="36.800000000000004" fill="#FFFFFF" />
+    <text x="230" y="335.8" font-family="system-ui, -apple-system, 'Inter', monospace" font-weight="800" font-size="41.4" fill="#FF000F" text-anchor="middle" dominant-baseline="central" letter-spacing="0.1em">COMMAND</text>
+  </g>
+</svg>

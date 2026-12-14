@@ -1,0 +1,80 @@
+{
+  "name": "ABB PO Command Center",
+  "short_name": "ABB PO",
+  "description": "Industrial purchase order tracking, vendor coordination, and material journey management system under SAP S/4HANA governance.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F5F6F8",
+  "theme_color": "#FF000F",
+  "categories": ["business", "productivity", "utilities"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icons/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "ABB Operations Command",
+      "short_name": "Command",
+      "description": "Executive purchase order telemetry & supplier triage",
+      "url": "/?tab=dashboard",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Supplier Extranet Portal",
+      "short_name": "Vendor Portal",
+      "description": "Assigned products and milestone dispatch queue",
+      "url": "/?tab=vendor-home",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Purchase Order Contracts",
+      "short_name": "PO Dossier",
+      "description": "Multi-vendor PO specifications and delivery ledgers",
+      "url": "/?tab=pos",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Exceptions & Approvals",
+      "short_name": "Exceptions",
+      "description": "Supplier delay notices and formal ABB determinations",
+      "url": "/?tab=concerns",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}

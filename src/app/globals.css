@@ -1,0 +1,246 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #F5F6F8;
+  --foreground: #17191D;
+  --card: #FFFFFF;
+  --card-foreground: #17191D;
+  --border: #E2E5E9;
+  --border-subtle: #EDF0F3;
+  --primary: #FF000F;
+  --primary-hover: #D6000D;
+  --graphite: #202124;
+  --charcoal: #17191D;
+  --secondary: #626B76;
+}
+
+body {
+  background-color: #F5F6F8;
+  color: #17191D;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom precision scrollbars for industrial density */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: #F5F6F8;
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
+
+/* Precision Industrial Status Badges */
+.badge-completed,
+.badge-success {
+  background-color: #EBF7EE;
+  color: #16834A;
+  border: 1px solid #BCE3C8;
+}
+
+.badge-in-progress,
+.badge-info {
+  background-color: #EBF5FB;
+  color: #0058A8;
+  border: 1px solid #BAE6FD;
+}
+
+.badge-warning,
+.badge-delayed {
+  background-color: #FEF7EC;
+  color: #B7791F;
+  border: 1px solid #FDE68A;
+}
+
+.badge-danger,
+.badge-blocked {
+  background-color: #FDF2F2;
+  color: #D92D20;
+  border: 1px solid #FECACA;
+}
+
+.badge-pending,
+.badge-neutral {
+  background-color: #F1F3F5;
+  color: #626B76;
+  border: 1px solid #E2E5E9;
+}
+
+.badge-gated {
+  background-color: #F5F3FF;
+  color: #7C3AED;
+  border: 1px solid #DDD6FE;
+}
+
+/* Industrial Card and Surface utility */
+.industrial-card {
+  background-color: #FFFFFF;
+  border: 1px solid #E2E5E9;
+  border-radius: 0.5rem;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.04), 0 1px 2px -1px rgba(0, 0, 0, 0.02);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.industrial-card:hover {
+  border-color: #CBD5E1;
+  box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.06);
+}
+
+.industrial-panel {
+  background-color: #FFFFFF;
+  border: 1px solid #E2E5E9;
+  border-radius: 0.5rem;
+  box-shadow: 0 1px 2px 0 rgba(16, 24, 40, 0.04);
+}
+
+/* Precision Tabular Formatting */
+.table-industrial {
+  border-collapse: separate;
+  border-spacing: 0;
+  width: 100%;
+}
+
+.table-industrial th {
+  background-color: #F8F9FA;
+  color: #475569;
+  font-weight: 700;
+  font-size: 0.6875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  border-bottom: 1px solid #E2E5E9;
+  padding: 0.625rem 0.875rem;
+  white-space: nowrap;
+}
+
+.table-industrial td {
+  padding: 0.75rem 0.875rem;
+  border-bottom: 1px solid #EDF0F3;
+  font-size: 0.8125rem;
+  color: #17191D;
+  vertical-align: middle;
+}
+
+.table-industrial tr:last-child td {
+  border-bottom: none;
+}
+
+.table-industrial tr:hover td {
+  background-color: #F8FAFC;
+}
+
+/* ABB Signature Top Indicator Line */
+.abb-indicator-top {
+  position: relative;
+}
+.abb-indicator-top::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background-color: #FF000F;
+  border-top-left-radius: inherit;
+  border-top-right-radius: inherit;
+}
+
+/* Tabular Number Alignment */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Safe area insets for mobile PWA */
+.safe-area-bottom {
+  padding-bottom: env(safe-area-inset-bottom, 1rem);
+}
+
+/* Accessible Interactive Controls */
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(255, 0, 15, 0.25);
+  border-color: #FF000F;
+}
+
+/* Industrial Button System */
+.btn-abb-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  background-color: #FF000F;
+  color: #FFFFFF;
+  font-weight: 700;
+  font-size: 0.75rem;
+  padding: 0.5rem 0.875rem;
+  border-radius: 0.375rem;
+  transition: all 0.15s ease;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.08);
+}
+.btn-abb-primary:hover {
+  background-color: #D6000D;
+}
+.btn-abb-primary:active {
+  transform: scale(0.98);
+}
+
+.btn-abb-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  background-color: #FFFFFF;
+  color: #17191D;
+  border: 1px solid #CBD5E1;
+  font-weight: 600;
+  font-size: 0.75rem;
+  padding: 0.5rem 0.875rem;
+  border-radius: 0.375rem;
+  transition: all 0.15s ease;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.04);
+}
+.btn-abb-secondary:hover {
+  background-color: #F8FAFC;
+  border-color: #94A3B8;
+}
+
+.btn-abb-dark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  background-color: #17191D;
+  color: #FFFFFF;
+  font-weight: 600;
+  font-size: 0.75rem;
+  padding: 0.5rem 0.875rem;
+  border-radius: 0.375rem;
+  transition: all 0.15s ease;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.08);
+}
+.btn-abb-dark:hover {
+  background-color: #202124;
+}
+
+/* Keyframe animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.18s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
